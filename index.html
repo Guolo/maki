@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indovinello di Luchino</title>
+  <style>
+    /* Reset e stili base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #f9d423, #ff4e50);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .indovinello {
+      background: rgba(0,0,0,0.4);
+      padding: 30px 20px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      max-width: 600px;
+      font-size: 1.3rem;
+      line-height: 1.8;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .indovinello:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+    }
+
+    @media (max-width: 480px) {
+      .indovinello {
+        font-size: 1.1rem;
+        padding: 25px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="indovinello">
+    Arriva gigante, ma non fa paura, regalo di Luchino, una vera premura.<br>
+    Con luci e colori riempie la stanza, basta un clic e inizia la danza.<br>
+    Film, serie fa brillare, ma da spento sembra solo guardare.<br>
+    Cos’è quell’oggetto dal grande valore che ci ha donato Luchino con tanto amore?
+  </div>
+</body>
+</html>
